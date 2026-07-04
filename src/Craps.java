@@ -15,7 +15,7 @@ public class Craps {
             // Phase 1: The Come-out roll
             int die1 = rnd.nextInt(6) + 1; // Linear generation 1 to 6
             int die2 = rnd.nextInt(6) + 1; // Linear generation 1 to 6
-            int sum = die1 + die2;         // Combined Gaussian distribution 2 to 12
+            int sum = die1 + die2;
 
             System.out.printf("Initial Roll: Die 1 = %d, Die 2 = %d | Sum = %d\n", die1, die2, sum);
 
@@ -35,7 +35,7 @@ public class Craps {
                 boolean pointPhase = true;
                 while (pointPhase) {
                     System.out.print("Trying for point... Press Enter to roll again.");
-                    in.nextLine(); // Interactively pauses the execution for the player
+                    in.nextLine();
 
                     die1 = rnd.nextInt(6) + 1;
                     die2 = rnd.nextInt(6) + 1;
